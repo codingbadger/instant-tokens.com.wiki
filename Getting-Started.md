@@ -10,7 +10,7 @@ Click the `Create account` link
 
 Enter your email address and choose a password
 
-![](https://github.com/codingbadger/instant-tokens.com/blob/master/wiki/GettingStarted/accountdetails.jpg)
+![](https://github.com/codingbadger/instant-tokens.com/blob/master/wiki/GettingStarted/AccountDetails.jpg)
 
 You will be sent an email with a Confirmation Code in it, enter the code in the next screen:
 
